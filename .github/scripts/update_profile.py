@@ -336,7 +336,6 @@ if __name__ == "__main__":
         calendar = get_calendar(login, token)
         repo_count, languages = get_languages(login, token)
 
-    render_heatmap(calendar)
     render_streak(calendar)
     STATS_OUTPUT.write_text(chart(calendar, repo_count, languages), encoding="utf-8")
     print(f"Updated contribution heatmap, streak card and language stats for {PROFILE_LOGIN if 'PROFILE_LOGIN' in globals() else os.environ.get('PROFILE_LOGIN', 'LeylaKhojasteh')}.")

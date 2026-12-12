@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="48" viewBox="0 0 104 48">
+  <rect x="1" y="1" width="47" height="46" rx="10" fill="#121e37" stroke="#304466"/>
+  <rect x="56" y="1" width="47" height="46" rx="10" fill="#241b38" stroke="#624064"/>
+  <path d="M9 29l8-6 7 3 12-10M64 29l8-6 7 3 12-10" fill="none" stroke="#829fe9" stroke-width="1.5" opacity=".8"/>
+  <g font-family="system-ui,sans-serif" font-size="12" font-weight="700" text-anchor="middle">
+    <text x="24" y="39" fill="#bad0ff">MQL4</text>
+    <text x="80" y="39" fill="#ffd0ed">MQL5</text>
+  </g>
+</svg>

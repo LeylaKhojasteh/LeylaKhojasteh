@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="366" viewBox="0 0 840 366" role="img" aria-labelledby="title description">
+<title id="title">GitHub activity overview and most-used languages</title>
+<desc id="description">434 contributions, 81 active days, 9 public repositories, busiest day 28 contributions.</desc>
+<defs>
+  <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#14213c"/><stop offset="1" stop-color="#19182f"/></linearGradient>
+  <clipPath id="language-bar"><rect x="24" y="215" width="792" height="9" rx="4.5"/></clipPath>
+</defs>
+<style>
+  text{font-family:system-ui,-apple-system,Segoe UI,sans-serif}
+  .title{fill:#f4f1ff;font-size:19px;font-weight:650}
+  .value{fill:#c4d6ff;font-size:27px;font-weight:700;font-variant-numeric:tabular-nums}
+  .label{fill:#dde4f7;font-size:13px}
+  .small{fill:#aebbd7;font-size:11px}
+  .lang{fill:#e2e8fc;font-size:12px;font-weight:550}
+</style>
+<g fill="url(#background)" stroke="#494364">
+  <rect x=".5" y=".5" width="839" height="136" rx="15"/>
+  <rect x=".5" y="148.5" width="839" height="195" rx="15"/>
+</g>
+<path d="M215 61v53m199-53v53m195-53v53" stroke="#424364"/>
+<text x="24" y="35" class="title">Activity Overview</text>
+<text x="686" y="33" class="small">Past 365 days · UTC</text>
+<text x="24" y="183" class="title">Most Used Languages</text>
+<text x="24" y="201" class="small">Code bytes in public, non-fork repositories</text>
+<text x="24" y="87" class="value">9</text><text x="24" y="109" class="label">Public repositories</text>
+<text x="239" y="87" class="value">81</text><text x="239" y="109" class="label">Active days</text>
+<text x="438" y="87" class="value">28</text><text x="438" y="109" class="label">Busiest day</text>
+<text x="633" y="87" class="value">434</text><text x="633" y="109" class="label">Contributions</text>
+<g clip-path="url(#language-bar)">
+  <rect x="24" y="215" width="297.8" height="9" fill="#5e9ffc"/>
+  <rect x="321.8" y="215" width="197.2" height="9" fill="#bd9bfa"/>
+  <rect x="519" y="215" width="145.7" height="9" fill="#a9e3ed"/>
+  <rect x="664.7" y="215" width="87.1" height="9" fill="#f7d88e"/>
+  <rect x="751.8" y="215" width="34.8" height="9" fill="#f0a37a"/>
+  <rect x="786.6" y="215" width="16.6" height="9" fill="#8db9ff"/>
+  <rect x="803.2" y="215" width="9.5" height="9" fill="#a7e2bb"/>
+  <rect x="812.7" y="215" width="3.3" height="9" fill="#f3a5dc"/>
+</g>
+<circle cx="28" cy="246" r="3.5" fill="#5e9ffc"/><text x="38" y="250" class="lang">TypeScript  37.6%</text>
+<circle cx="28" cy="268" r="3.5" fill="#bd9bfa"/><text x="38" y="272" class="lang">CSS  24.9%</text>
+<circle cx="28" cy="290" r="3.5" fill="#a9e3ed"/><text x="38" y="294" class="lang">SCSS  18.4%</text>
+<circle cx="28" cy="312" r="3.5" fill="#f7d88e"/><text x="38" y="316" class="lang">JavaScript  11.0%</text>
+<circle cx="438" cy="246" r="3.5" fill="#f0a37a"/><text x="448" y="250" class="lang">HTML  4.4%</text>
+<circle cx="438" cy="268" r="3.5" fill="#8db9ff"/><text x="448" y="272" class="lang">Python  2.1%</text>
+<circle cx="438" cy="290" r="3.5" fill="#a7e2bb"/><text x="448" y="294" class="lang">MQL4  1.2%</text>
+<circle cx="438" cy="312" r="3.5" fill="#f3a5dc"/><text x="448" y="316" class="lang">MQL5  0.5%</text>
+<text x="2" y="361" class="small">Source: GitHub · 2026-12-11 UTC</text>
+</svg>

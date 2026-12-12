@@ -33,10 +33,6 @@
 
 
 <p align="center">
-  <img src="./assets/contribution-heatmap.gif" alt="Animated GitHub contribution heatmap for the last 365 days" width="100%" />
-</p>
-
-<p align="center">
   <img src="./assets/contribution-streak.svg" alt="Total GitHub contributions, current streak and longest streak" width="100%" />
 </p>
 

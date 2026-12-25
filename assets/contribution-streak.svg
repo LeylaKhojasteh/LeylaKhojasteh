@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-labelledby="title desc">
 <title id="title">Leyla's GitHub contribution streak</title>
-<desc id="desc">553 contributions, current streak 0 days, longest streak 11 days, through 2026-12-24 UTC.</desc>
+<desc id="desc">553 contributions, current streak 0 days, longest streak 11 days, through 2026-12-25 UTC.</desc>
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111c32"/><stop offset="1" stop-color="#211b3c"/></linearGradient><linearGradient id="pink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3a6d7"/><stop offset="1" stop-color="#9bc8ff"/></linearGradient></defs>
 <style>text{font-family:system-ui,-apple-system,Segoe UI,sans-serif}.heading{fill:#f4efff;font-size:17px;font-weight:650}.value{fill:#f5f2ff;font-size:34px;font-weight:750}.accent{fill:url(#pink)}.label{fill:#bdc9e2;font-size:13px}.note{fill:#8493b2;font-size:10px}</style>
 <rect x="1" y="1" width="898" height="188" rx="16" fill="url(#bg)" stroke="#414663"/>
@@ -14,5 +14,5 @@
 <text x="450" y="159" text-anchor="middle" class="label">Current Streak · Days</text>
 <text x="750" y="101" text-anchor="middle" class="value">11</text>
 <text x="750" y="129" text-anchor="middle" class="label">Longest Streak · Days</text>
-<text x="26" y="176" class="note">GitHub contribution calendar · Updated 2026-12-24 UTC</text>
+<text x="26" y="176" class="note">GitHub contribution calendar · Updated 2026-12-25 UTC</text>
 </svg>
